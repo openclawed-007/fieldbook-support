@@ -1,0 +1,51 @@
+name: Bug report
+description: Report something broken in Fieldbook
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. Please do not include private client data, addresses, phone numbers, job photos, or backup files.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the issue and what you expected instead.
+      placeholder: I was trying to...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that trigger the issue.
+      placeholder: |
+        1. Open...
+        2. Tap...
+        3. See...
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: iPhone 15, Pixel 8, Windows laptop, etc.
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      placeholder: Safari, Chrome, Edge, Firefox, etc.
+  - type: dropdown
+    id: install-mode
+    attributes:
+      label: How are you using Fieldbook?
+      options:
+        - Installed app / Add to Home Screen
+        - Browser tab
+        - Not sure
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots are useful, but remove any private customer information first.

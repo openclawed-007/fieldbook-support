@@ -1,0 +1,39 @@
+name: Feature request
+description: Suggest an improvement for Fieldbook
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fieldbook is deliberately simple and single-user. Requests are most useful when they describe a real job-site problem.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: When I am on a job, I need to...
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Fieldbook to do?
+      placeholder: It would help if...
+    validations:
+      required: true
+  - type: dropdown
+    id: work-type
+    attributes:
+      label: What kind of work do you do?
+      options:
+        - Electrical / plumbing / HVAC
+        - Cleaning
+        - Gardening / landscaping
+        - Handyman / contracting
+        - Inspection / property management
+        - Vehicle repair / mobile mechanic
+        - Other
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
